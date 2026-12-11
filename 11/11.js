@@ -47,4 +47,3 @@ data
 })
 
 console.log(sum)
-
